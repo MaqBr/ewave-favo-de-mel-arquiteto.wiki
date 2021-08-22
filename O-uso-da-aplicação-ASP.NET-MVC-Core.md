@@ -23,4 +23,17 @@
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-dashboard-comandas-iniciadas.PNG?raw=true)
 
+## Detalhes da comanda:
+### Ações disponíveis na comanda
+    - Adicionar itens (redireciona para a vitrine)
+    - Enviar para a cozinha 
+    - Fechar comanda 
+    - Cancelar comanda
+
+### Ações disponíveis nos itens da comanda
+    - Atualizar quantidade 
+    - Excluir item 
+
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-detalhes-comanda-opcoes-menu.PNG?raw=true)
+
 
