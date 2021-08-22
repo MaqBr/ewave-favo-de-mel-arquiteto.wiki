@@ -1,6 +1,6 @@
 Neste repositório, você encontrará uma aplicação com a arquitetura de microsserviço usando .NET Core e Docker.
 
-Cada contêiner é uma implantação de microsserviço (como o microsserviço de venda, catálogo, e o microsserviço de identidade/autenticação) que é consumido por uma aplicação cliente desenvolvido em ASP.NET MVC Core. 
+Cada contêiner é uma implantação de microserviço (venda, catálogo, e identidade) que é consumido por uma aplicação cliente desenvolvido em ASP.NET MVC Core. 
 
 A imagem abaixo mostra a estrutura da Solution no Visual Studio para esses microsserviços/contêineres e cliente ASP.NET Core MVC.
 
