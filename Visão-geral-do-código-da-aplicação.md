@@ -19,9 +19,9 @@ Descrição das camadas da aplicação:
 
 2) A camada src/Microservices/Catalogo, contém o microserviço de catálogo de produtos. Arquitetura em Domain Driven Design (DDD) e MSSQL Server para persistência de dados.
 
-3) A camada src/Core, contém os modelos, eventos e serviços de domínio.  Esta camada serve como núcleo (core) para os eventos de integração com os microserviços e demais recursos. Esta camada também possui a implementação de leitura e escrita de eventos do padrão EventSourcing.
+3) A camada src/Microservices/Core, contém os modelos, eventos e serviços de domínio.  Esta camada serve como núcleo (core) para os eventos de integração com os microserviços e demais recursos. Esta camada também possui a implementação de leitura e escrita de eventos do padrão EventSourcing.
 
-4) Aguarde publicação.
+4) A camada src/Microservices/Identity, contém o microserviço de identidade (autenticação e autorização) de usuários. É uma implementação do ASP.NET Identity Core com o padrão JWT e autorização via Claims. 
 
 5) Aguarde publicação.
 
