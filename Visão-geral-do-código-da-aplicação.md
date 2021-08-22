@@ -23,7 +23,7 @@ Descrição das camadas da aplicação:
 
 4) A camada src/Microservices/Identity, contém o microserviço de identidade (autenticação e autorização) de usuários. É uma implementação do ASP.NET Identity Core com o padrão JWT e autorização via Claims. 
 
-5) Aguarde publicação.
+5) A camada src/Microservices/Identity, contém os registros do padrão DI (injeção de dependência) / IoC (Inversão de Controle) nativo do .NET Core para servir os microserviços.
 
 6) Aguarde publicação.
 
