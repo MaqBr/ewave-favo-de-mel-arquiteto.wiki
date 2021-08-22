@@ -1,5 +1,4 @@
-Neste repositório, você encontrará um aplicativo com a arquitetura de microsserviço usando .NET Core e Docker.
-O exemplo de domínio de negócios do 'Favo de Mel' é implementado como um aplicativo de vários contêineres. 
+Neste repositório, você encontrará uma aplicação com a arquitetura de microsserviço usando .NET Core e Docker.
 
 Cada contêiner é uma implantação de microsserviço (como o microsserviço de venda, catálogo, e o microsserviço de identidade/autenticação) que é consumido por uma aplicação cliente desenvolvido em ASP.NET MVC Core. 
 
