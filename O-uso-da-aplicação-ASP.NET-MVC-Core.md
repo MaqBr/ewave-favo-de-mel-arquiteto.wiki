@@ -16,15 +16,14 @@
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-abertura-comanda.PNG?raw=true)
 
+### Após a abertura das comadas, as mesas mudam para o estado de 'OCUPADO' e não é possível abrir novas comandas até que as mesmas sejam fechadas ou canceladas:
+
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-dashboard-mesas-ocupadas.PNG?raw=true)
+
 ## Vitrine de produtos para adicionar itens na comanda:
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-adicionar-itens-comanda.PNG?raw=true)
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-adicionar-itens-comanda-detalhe-produto.PNG?raw=true)
-
-### Após a abertura das comadas, as mesas mudam para o estado de 'OCUPADO' e não é possível abrir novas comandas até que a mesma sejam fechadas ou canceladas:
-
-![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-dashboard-mesas-ocupadas.PNG?raw=true)
-
 
 ## Painel de visualização (dashboard):
 ### Situação: INICIADO
