@@ -1,1 +1,1 @@
-Welcome to the ewave-favo-de-mel-arquiteto wiki!
+Welcome to the ewave-favo-de-mel-arquiteto wiki
