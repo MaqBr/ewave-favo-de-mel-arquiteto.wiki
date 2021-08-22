@@ -17,15 +17,15 @@ Descrição das camadas da aplicação:
 
   1.2) A camada BuildingBlocks -> src/BuildingBlocks/WebHostCustomization, contém a implementação de customização de migração de dados do EntityFramework Core para os microserviços de catálogo, vendas e identidade.  Foi implementado nessa camada conexões SQL resilientes com o Entity Framework Core para retentativas de carga de dados nos contâiners.
 
-2) A camada src/Microservices/Catalogo, contém o microserviço de catálogo de produtos. Arquitetura em Domain Driven Design (DDD), CQRS com MediatR e MSSQL Server para persistência de dados.
+2) A camada src/Microservices/Catalogo, contém o microserviço de catálogo de produtos. Arquitetura em Domain Driven Design (DDD), CQRS com MediatR e MSSQL Server para persistência de dados.  Foram implementados testes de unidade e funcionais com banco de dados em memória com o migration do EntityFramework Core.
 
 3) A camada src/Microservices/Core, contém os modelos, eventos e serviços de domínio.  Esta camada serve como núcleo (core) para os eventos de integração com os microserviços e demais recursos. Esta camada também possui a implementação de leitura e escrita de eventos do padrão EventSourcing.
 
 4) A camada src/Microservices/Identity, contém o microserviço de identidade (autenticação e autorização) de usuários. É uma implementação do ASP.NET Identity Core com o padrão JWT e autorização via Claims. 
 
-5) A camada src/Microservices/Identity, contém os registros do padrão DI (injeção de dependência) / IoC (Inversão de Controle) nativo do .NET Core para servir os microserviços.
+5) A camada src/Microservices/Infrastructure, contém os registros do padrão DI (injeção de dependência) / IoC (Inversão de Controle) nativo do .NET Core para servir os microserviços.
 
-6) A camada src/Microservices/Venda, contém o microserviço de vendas(pedidos/comandas). Arquitetura em Domain Driven Design (DDD), CQRS com MediatR e MSSQL Server para persistência de dados.
+6) A camada src/Microservices/Venda, contém o microserviço de vendas(pedidos/comandas). Arquitetura em Domain Driven Design (DDD), CQRS com MediatR e MSSQL Server para persistência de dados.  Foram implementados testes de unidade e funcionais com banco de dados em memória com o migration do EntityFramework Core.
 
 7) A camada src/Microservices/WebStatus, contém o microserviço de monitoramento da saúde (Health Checks) dos microserviços, banco de dados (vendas, catálogo e identidade), Bus RabbitMQ e aplicação MVC. Foi implementado ASP.NET Health Checks com o projeto open source Xabaril/AspNetCore.DiagnosticsHealthChecks.
 
