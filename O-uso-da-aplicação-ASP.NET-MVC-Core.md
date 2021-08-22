@@ -17,7 +17,9 @@
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-adicionar-itens-comanda.PNG?raw=true)
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-adicionar-itens-comanda-detalhe-produto.PNG?raw=true)
 
-## Painel de visualização (dashboard) comandas enviadas para cozinha (situação: INICIADO):
+## Painel de visualização (dashboard):
+### Situação: INICIADO
+#### Comandas enviadas para cozinha
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-dashboard-comandas-iniciadas.PNG?raw=true)
 
