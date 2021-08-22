@@ -16,7 +16,7 @@
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-abertura-comanda.PNG?raw=true)
 
-### Após a abertura das comadas, as mesas mudam para o estado de 'OCUPADO' e não é possível abrir novas comandas até que as mesmas sejam fechadas ou canceladas:
+#### Após a abertura das comadas, as mesas mudam para o estado de 'OCUPADO' e não é possível abrir novas comandas até que as mesmas sejam fechadas ou canceladas:
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-dashboard-mesas-ocupadas.PNG?raw=true)
 
