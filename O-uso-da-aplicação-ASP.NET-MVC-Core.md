@@ -2,6 +2,10 @@
 
 ## Autenticação:
 
+ - Perfil Garçom
+   - Usuário: garcom@teste.com
+   - Senha: Teste@123
+
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-login.png?raw=true)
 
 ## Mesas disponíveis para abertura de comanda:
@@ -36,4 +40,28 @@
 
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-detalhes-comanda-opcoes-menu.PNG?raw=true)
 
+# Perfil Cozinha:
+
+## Autenticação:
+ - Perfil Cozinha
+   - Usuário: cozinha@teste.com
+   - Senha: Teste@123  
+
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-cozinha-login.png?raw=true)
+
+## Painel de visualização (dashboard):
+### Situação: INICIADO
+#### Comandas enviadas para cozinha pelo garçom
+
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-cozinha-dashboard-comandas-iniciadas.PNG?raw=true)
+
+## Detalhes da comanda:
+### Ações disponíveis na comanda
+    - Enviar para o garçom (altera a situação da comada para ENTREGUE)
+    - Cancelar comanda
+
+### Ações disponíveis nos itens da comanda
+    - Atualizar a situação dos itens (EM PREPARO, PRONTO OU CANCELADO) 
+
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-cozinha-atualizar-situacao-produto.png?raw=true)
 
