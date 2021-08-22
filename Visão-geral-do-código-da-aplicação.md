@@ -15,7 +15,7 @@ Descrição das camadas da aplicação:
 
   1.1) A camada BuildingBlocks -> src/BuildingBlocks/EventSourcing, contém a abstração e implementação do padrão EventSourcing para o banco de dados NoSQL EventStore.
 
-  1.2) A camada BuildingBlocks -> src/BuildingBlocks/WebHostCustomization, contém a implementação de customização de migração de dados do EntityFramework Core para os microserviços de catálogo, vendas e identidade.
+  1.2) A camada BuildingBlocks -> src/BuildingBlocks/WebHostCustomization, contém a implementação de customização de migração de dados do EntityFramework Core para os microserviços de catálogo, vendas e identidade.  Foi implementado nessa camada conexões SQL resilientes com o Entity Framework Core para retentativas de carga de dados nos contâiners.
 
 2) A camada src/Microservices/Catalogo, contém o microserviço de catálogo de produtos. Arquitetura em Domain Driven Design (DDD) e MSSQL Server para persistência de dados.
 
@@ -25,7 +25,7 @@ Descrição das camadas da aplicação:
 
 5) A camada src/Microservices/Identity, contém os registros do padrão DI (injeção de dependência) / IoC (Inversão de Controle) nativo do .NET Core para servir os microserviços.
 
-6) Aguarde publicação.
+6) A camada src/Microservices/Venda, contém o microserviço de vendas de produtos. Arquitetura em Domain Driven Design (DDD), CQRS com MediatR e MSSQL Server para persistência de dados.
 
 7) Aguarde publicação.
 
