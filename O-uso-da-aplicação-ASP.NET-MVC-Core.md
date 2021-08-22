@@ -5,7 +5,8 @@
     - Gerencia itens da comandas (produtos): adicionar, atualizar, excluir
 
 ### Informações adicionais
- - Somente o perfil de garçom tem a função de fechar a comanda.
+ - É obrigatório escolher a mesa informado o código alfanumérico de identificação para criar uma comanda (início do processo)
+ - Somente o perfil de garçom tem a função de fechar a comanda (término do processo)
  - Caso o cozinheiro cancele a comanda, o mesmo deverá fecha-la para liberar a mesa
 
 ## Autenticação:
