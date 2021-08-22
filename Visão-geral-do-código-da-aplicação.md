@@ -11,7 +11,7 @@ A imagem abaixo mostra a estrutura da Solution no Visual Studio para esses micro
 
 Descrição das camadas da aplicação:
 
-1) A camada BuildingBlocks -> src/BuildingBlocks/EventBus, contém a abstração e implementação do padrão EventBus para o message broker RabbitMQ.
+1) A camada BuildingBlocks -> src/BuildingBlocks/EventBus, contém a abstração e implementação do padrão EventBus para o message broker RabbitMQ.  Foi implementado conexões resilientes com o componente Polly para retentativas de conexão com o RabbitMQ.
 
   1.1) A camada BuildingBlocks -> src/BuildingBlocks/EventSourcing, contém a abstração e implementação do padrão EventSourcing para o banco de dados NoSQL EventStore.
 
