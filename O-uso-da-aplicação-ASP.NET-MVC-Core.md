@@ -1,5 +1,13 @@
 # Perfil Garçom:
 
+### Credenciais do perfil:
+    - Gerenciar comandas: visualizar, abrir, fechar, cancelar e enviar para cozinha 
+    - Gerencia itens da comandas (produtos): adicionar, atualizar, excluir
+
+### Informações adicionais
+ - Somente o perfil de garçom tem a função de fechar a comanda.
+ - Caso o cozinheiro cancele a comanda, o mesmo deverá fecha-la para liberar a mesa
+
 ## Autenticação:
 
  - Perfil Garçom
