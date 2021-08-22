@@ -6,7 +6,7 @@ Cada contêiner é uma implantação de microsserviço (como o microsserviço de
 A imagem abaixo mostra a estrutura da Solution no Visual Studio para esses microsserviços/contêineres e cliente ASP.NET Core MVC.
 
 
-![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/SolutionExplorer.png?raw=true)
+![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/11f78eab04f5db983d0e827eb424ba9910aa66de/docs/SolutionExplorer.png?raw=true)
 
 
 Descrição das camadas da aplicação:
