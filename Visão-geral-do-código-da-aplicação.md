@@ -11,7 +11,11 @@ A imagem abaixo mostra a estrutura da Solution no Visual Studio para esses micro
 
 Descrição das camadas da aplicação:
 
-1) A camada src/BuildingBlocks/EventBus, contém a abstração e implementação do padrão EventBus para o message broker RabbitMQ.
+1) A camada BuildingBlocks -> src/BuildingBlocks/EventBus, contém a abstração e implementação do padrão EventBus para o message broker RabbitMQ.
+
+  1.1) A camada BuildingBlocks -> src/BuildingBlocks/EventSourcing, contém a abstração e implementação do padrão EventSourcing para o banco de dados NoSQL EventStore.
+
+  1.2) A camada BuildingBlocks -> src/BuildingBlocks/WebHostCustomization, contém a implementação de customização de migração de dados do EntityFramework Core para os microserviços de catálogo, vendas e identidade.
 
 2) A camada src/Microservices/Catalogo, contém o microserviço de catálogo de produtos. Arquitetura em Domain Driven Design (DDD) e MSSQL Server para persistência de dados.
 
