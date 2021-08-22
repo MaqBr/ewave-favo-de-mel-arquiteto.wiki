@@ -54,6 +54,9 @@
 ![](https://github.com/MaqBr/ewave-favo-de-mel-arquiteto/blob/master/docs/perfil-garcom-detalhes-comanda-opcoes-menu.PNG?raw=true)
 
 # Perfil Cozinha:
+### Credenciais do perfil:
+    - Visualizar comandas iniciadas (enviadas para cozinha): visualizar, cancelar e enviar para o atendimento (garçom) 
+    - Gerencia itens da comandas (produtos): atualizar a situação dos itens da comanda (EM PREPARO, PRONTO OU CANCELADO)
 
 ## Autenticação:
  - Perfil Cozinha
